@@ -3,98 +3,168 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>김하늘 포트폴리오 샘플</title>
-<meta name="description" content="취업 준비생을 위한 1페이지 웹 포트폴리오 샘플입니다. 가상 인물입니다.">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<title>김하늘 — 콘텐츠 마케팅 포트폴리오</title>
+<meta name="description" content="신입 콘텐츠 마케터 김하늘의 포트폴리오 (AEROS 스튜디오 제작 샘플, 가상 인물)">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--soft:light-dark(#5a626d,#a7afba);--line:light-dark(#e6e9ee,#262b33);--card:light-dark(#f5f7fa,#171b21);--accent:#0a5cff;--hl:#ffb400}
+:root{--ink:#171717;--mute:#6f6f6f;--line:#e4e4e4;--paper:#fff}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans KR",system-ui,sans-serif;word-break:keep-all}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:58px;gap:12px;flex-wrap:wrap}
-nav b{font-size:18px}
-nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-nav ul a{display:inline-block;padding:10px;text-decoration:none;border-radius:8px}
-nav ul a:hover,nav ul a:focus-visible{background:var(--card);outline:none}
-header{padding:56px 0 40px;display:grid}
-header .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center}
-.kicker{color:var(--accent);font-weight:700;margin:0 0 8px}
-h1{font-size:clamp(34px,6vw,50px);line-height:1.1;margin:0 0 16px}
-h1 mark{background:linear-gradient(transparent 60%,var(--hl) 60%);color:inherit}
-header p{color:var(--soft);font-size:18px;margin:0 0 24px;max-width:32em}
-.btns{display:flex;gap:10px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--accent)}
-.btn.main{background:var(--accent);color:#fff}.btn.sub{color:var(--accent)}
-.avatar{aspect-ratio:1;border-radius:24px;background:var(--accent);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;max-width:320px;width:100%;justify-self:end}
-.avatar svg{width:80%}
-section{padding:48px 0;border-top:1px solid var(--line)}
-h2{font-size:28px;margin:0 0 20px}
-.skills{display:flex;flex-wrap:wrap;gap:8px}
-.skills span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
-.proj{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
-.p{background:var(--card);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
-.p h3{margin:0;font-size:19px}
-.p .res{font-weight:700;color:var(--accent)}
-.p p{margin:0;color:var(--soft);font-size:15px}
-.p small{color:var(--soft)}
-.tl{display:grid;gap:0}
-.row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
-.row b{display:block}
-.row span{color:var(--soft)}
-.contact{display:flex;flex-wrap:wrap;gap:24px;font-size:18px}
-footer{padding:28px 0;color:var(--soft);font-size:13px;border-top:1px solid var(--line)}
-@media(max-width:700px){header .wrap{grid-template-columns:minmax(0,1fr)}.avatar{order:-1;max-width:160px;justify-self:start}.row{grid-template-columns:minmax(0,1fr);gap:2px}}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:28px 0;font-size:15px;flex-wrap:wrap}
+.top nav{display:flex;gap:20px}
+.top nav a{text-decoration:none;color:var(--mute)}
+.top nav a:hover{color:var(--ink)}
+
+.intro{padding:64px 0 88px}
+.intro h1{font-size:clamp(44px,8.5vw,104px);font-weight:800;letter-spacing:-.045em;line-height:1.08;margin:0 0 40px}
+.intro p{font-size:clamp(19px,2.2vw,23px);line-height:1.6;max-width:30em;margin:0;color:#333}
+.intro p+p{margin-top:14px;color:var(--mute);font-size:17px}
+
+.work{padding:24px 0 40px}
+.case{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.case h2{font-size:30px;letter-spacing:-.03em;line-height:1.2;margin:0 0 6px}
+.case .when{color:var(--mute);font-size:15px;margin:0 0 22px}
+.case dl{margin:0;display:grid;gap:14px}
+.case dt{font-weight:700;font-size:15px}
+.case dd{margin:2px 0 0;color:#3a3a3a}
+.case .big{font-size:22px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+
+/* 1. 인스타 피드 */
+.feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:#f2f2f2;padding:4px;border-radius:6px}
+.feed div{aspect-ratio:4/5;padding:9%;display:flex;flex-direction:column;justify-content:space-between;font-weight:800;letter-spacing:-.03em;line-height:1.15;font-size:clamp(10px,1.5vw,16px)}
+.feed small{font-weight:600;font-size:.62em;opacity:.75;letter-spacing:0}
+.n{background:#1d2b53;color:#fff}.y{background:#ffd23f;color:#1d2b53}.c{background:#f4f1ff;color:#1d2b53}
+
+/* 2. 스탬프 카드 */
+.stamp{background:#e9dfcf;padding:clamp(20px,4vw,40px);border-radius:6px}
+.card{background:#fffaf1;border-radius:4px;padding:22px 22px 18px;box-shadow:0 1px 0 #d9ccb7,0 14px 30px -18px rgba(60,40,20,.45);transform:rotate(-2deg);max-width:440px;margin:0 auto}
+.card b{display:block;font-size:20px;letter-spacing:-.03em;color:#4a3426}
+.card span{font-size:13px;color:#8a7360}
+.dots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:18px 0 12px}
+.dots i{aspect-ratio:1;border:2px dashed #c9b49b;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:11px;color:#c0392b}
+.dots i.on{border:2.5px solid #c0392b;transform:rotate(-12deg)}
+.card p{margin:0;font-size:13px;color:#8a7360;border-top:1px dashed #d9ccb7;padding-top:10px}
+
+/* 3. 숏폼 */
+.shorts{display:flex;gap:14px;justify-content:center;background:#ffe3ec;padding:28px 16px;border-radius:6px}
+.ph{width:min(150px,30%);aspect-ratio:9/16;border-radius:14px;background:#111;position:relative;overflow:hidden;color:#fff;flex:none}
+.ph:nth-child(2){transform:translateY(-14px)}
+.ph .bg{position:absolute;inset:0}
+.ph p{position:absolute;left:10%;right:10%;bottom:12%;margin:0;font-weight:800;font-size:clamp(11px,1.4vw,15px);line-height:1.25;letter-spacing:-.03em;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.ph em{position:absolute;top:8%;left:10%;font-style:normal;font-size:10px;background:rgba(255,255,255,.2);padding:2px 7px;border-radius:99px}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;padding:72px 0;border-top:1px solid var(--line)}
+.about h2{font-size:15px;margin:0 0 16px;color:var(--mute);font-weight:600}
+.about ul{list-style:none;margin:0;padding:0}
+.about li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.about li span:last-child{color:var(--mute);flex:none}
+.tools{font-size:19px;line-height:1.9;margin:0}
+
+.end{background:var(--ink);color:#fff;padding:88px 0 40px}
+.end h2{font-size:clamp(34px,6vw,64px);letter-spacing:-.04em;line-height:1.05;margin:0 0 28px;font-weight:800}
+.end a.mail{display:inline-block;font-size:clamp(18px,2.4vw,24px);text-decoration:none;border-bottom:2px solid #fff;padding-bottom:2px}
+.end .fine{margin-top:72px;font-size:13px;color:#9a9a9a;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.end a:focus-visible{outline-color:#fff}
+
+@media(max-width:800px){.case,.about{grid-template-columns:minmax(0,1fr);gap:28px}.case .vis{order:-1}.intro{padding:32px 0 56px}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>김하늘</b><ul><li><a href="#projects">프로젝트</a></li><li><a href="#career">경력</a></li><li><a href="#contact">연락처</a></li></ul></div></nav>
+<div class="w">
+<header class="top"><strong>김하늘</strong><nav><a href="#work">작업</a><a href="#about">이력</a><a href="#contact">연락</a></nav></header>
 
-<header><div class="wrap">
-<div>
-<p class="kicker">신입 마케터 지원</p>
-<h1>숫자로 <mark>증명하는</mark><br>콘텐츠 마케터 김하늘입니다</h1>
-<p>학생회 SNS를 6개월 만에 팔로워 3배로 키웠고, 카페 아르바이트 중 만든 이벤트로 주말 매출을 끌어올렸습니다.</p>
-<div class="btns"><a class="btn main" href="#projects">프로젝트 보기</a><a class="btn sub" href="#contact">연락하기</a></div>
+<section class="intro">
+<h1>김하늘<br>콘텐츠 마케터</h1>
+<p>학생회 인스타그램을 2년 동안 맡으면서, 사람들이 어떤 게시물은 저장하고 어떤 게시물은 그냥 넘기는지 매주 기록했습니다. 그 기록을 바탕으로 기획하는 신입 마케터를 찾고 계시다면 아래 작업을 봐 주세요.</p>
+<p>2026년 2월 경영학과 졸업 · 서울 거주 · 바로 출근 가능</p>
+</section>
 </div>
-<div class="avatar" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="78" r="40" fill="#ffd9b8"/><path d="M58 70c0-30 20-44 42-44s42 14 42 44c-10-14-26-20-42-20s-32 6-42 20z" fill="#2a1d17"/><path d="M30 200c6-48 34-74 70-74s64 26 70 74z" fill="#fff"/><path d="M84 126h32l-16 22z" fill="#ffb400"/></svg></div>
-</div></header>
 
-<section id="skills"><div class="wrap">
-<h2>할 수 있는 것</h2>
-<div class="skills" id="skills-list"></div>
-</div></section>
+<main class="w work" id="work">
+<article class="case">
+<div class="vis"><div class="feed" aria-label="학생회 인스타그램 카드뉴스 9개 예시">
+<div class="n">시험기간<br>열람실<br>빈자리 지도<small>11월 2주차</small></div>
+<div class="y">학식<br>이번 주<br>메뉴판<small>매주 월요일</small></div>
+<div class="c">복학생이<br>제일 많이<br>묻는 질문<small>저장 312</small></div>
+<div class="y">축제<br>부스 신청<br>D-3<small>공지</small></div>
+<div class="n">장학금<br>놓치기 쉬운<br>3가지<small>저장 488</small></div>
+<div class="c">졸업사진<br>촬영 일정<small>공지</small></div>
+<div class="c">새내기<br>수강신청<br>순서<small>저장 401</small></div>
+<div class="n">셔틀버스<br>시간표<br>바뀜<small>긴급</small></div>
+<div class="y">총학<br>회의록<br>3줄 요약<small>매월</small></div>
+</div></div>
+<div>
+<h2>학생회 인스타그램 개편</h2>
+<p class="when">2024.03 – 2026.01 · 기획과 디자인을 혼자 담당</p>
+<dl>
+<dt>문제</dt><dd>공지만 올리다 보니 게시물이 올라와도 아무도 보지 않았습니다.</dd>
+<dt>한 일</dt><dd>공지는 짧게 줄이고, 학생들이 저장해 둘 만한 정보(열람실, 장학금, 수강신청)를 매주 정해진 요일에 올렸습니다.</dd>
+<dt>결과</dt><dd class="big">팔로워 420명 → 1,350명</dd>
+</dl>
+</div>
+</article>
 
-<section id="projects"><div class="wrap">
-<h2>프로젝트</h2>
-<div class="proj" id="proj-list"></div>
-</div></section>
+<article class="case">
+<div class="vis"><div class="stamp"><div class="card" aria-label="카페 주말 스탬프 카드 예시">
+<b>모퉁이 커피 주말 도장</b><span>토·일 음료 한 잔에 도장 하나</span>
+<div class="dots"><i class="on">찍</i><i class="on">찍</i><i class="on">찍</i><i class="on">찍</i><i class="on">찍</i><i class="on">찍</i><i class="on">찍</i><i></i><i></i><i>무료</i></div>
+<p>10개 모으면 음료 한 잔 무료 · 인스타 인증 시 도장 하나 더</p>
+</div></div></div>
+<div>
+<h2>동네 카페 주말 도장 이벤트</h2>
+<p class="when">2025.10 – 2025.12 · 아르바이트 중 사장님께 직접 제안</p>
+<dl>
+<dt>문제</dt><dd>평일엔 근처 회사원으로 붐비는데, 주말엔 손님이 절반으로 줄었습니다.</dd>
+<dt>한 일</dt><dd>주말에만 찍어 주는 도장 카드를 만들고, 인스타그램에 인증하면 도장을 하나 더 주도록 했습니다. 카드는 캔바로 직접 디자인해 인쇄했습니다.</dd>
+<dt>결과</dt><dd class="big">석 달 동안 카드 260장 배포, 재방문 손님이 늘어 사장님이 이벤트를 계속 운영 중</dd>
+</dl>
+</div>
+</article>
 
-<section id="career"><div class="wrap">
-<h2>경력 · 학력</h2>
-<div class="tl" id="tl"></div>
-</div></section>
+<article class="case">
+<div class="vis"><div class="shorts" aria-label="지역 축제 숏폼 영상 기획 화면 3개">
+<div class="ph"><div class="bg" style="background:linear-gradient(160deg,#ff7aa2,#7a2bff)"></div><em>1편</em><p>축제 처음 가는 사람이 제일 먼저 할 일</p></div>
+<div class="ph"><div class="bg" style="background:linear-gradient(160deg,#ffb36b,#ff4f6d)"></div><em>2편</em><p>줄 안 서고 먹는 시간대</p></div>
+<div class="ph"><div class="bg" style="background:linear-gradient(160deg,#4ec3ff,#2a3bff)"></div><em>3편</em><p>막차 놓치지 않는 법</p></div>
+</div></div>
+<div>
+<h2>지역 축제 숏폼 홍보 기획</h2>
+<p class="when">2025.05 · 시 주최 대학생 공모전 · 4명 중 기획 담당</p>
+<dl>
+<dt>아이디어</dt><dd>축제 소개 대신, 처음 가는 20대가 실제로 궁금해할 질문 세 가지를 15초 영상으로 답하는 시리즈를 제안했습니다.</dd>
+<dt>결과</dt><dd class="big">장려상</dd>
+</dl>
+</div>
+</article>
+</main>
 
-<section id="contact"><div class="wrap">
-<h2>연락처</h2>
-<div class="contact"><span>이메일: haneul@example.com</span><span>전화: 010-0000-0000</span></div>
-</div></section>
+<div class="w">
+<section class="about" id="about">
+<div>
+<h2>이력</h2>
+<ul>
+<li><span>경영학과 졸업</span><span>2026.02</span></li>
+<li><span>학생회 홍보부장</span><span>2024 – 2026</span></li>
+<li><span>모퉁이 커피 아르바이트</span><span>2025 – 2026</span></li>
+<li><span>GA4 기초 과정 수료</span><span>2024</span></li>
+</ul>
+</div>
+<div>
+<h2>쓸 줄 아는 도구</h2>
+<p class="tools">캔바, 피그마 기초, 인스타그램 인사이트, 구글 애널리틱스 4, 엑셀(피벗, VLOOKUP), 캡컷</p>
+</div>
+</section>
+</div>
 
-<footer><div class="wrap">포트폴리오용 샘플입니다. 인물과 경력은 가상입니다. · 제작 AEROS 스튜디오</div></footer>
-
-<script>
-{
-const skills=["인스타그램 운영","카드뉴스 기획","캔바·피그마","구글 애널리틱스 기초","엑셀 데이터 정리","블로그 글쓰기"];
-document.getElementById('skills-list').innerHTML=skills.map(s=>`<span>${s}</span>`).join('');
-const proj=[
-{t:"학생회 인스타그램 리뉴얼",r:"팔로워 420 → 1,350명",d:"게시물 톤을 통일하고 주 3회 카드뉴스를 연재했습니다.",m:"2025.03 – 2025.08 · 기획·디자인 담당"},
-{t:"카페 주말 스탬프 이벤트",r:"주말 방문 고객 증가",d:"아르바이트 중 사장님께 제안해 스탬프 카드와 SNS 인증 이벤트를 진행했습니다.",m:"2025.10 – 2025.12 · 제안·운영"},
-{t:"공모전: 지역 축제 홍보안",r:"장려상",d:"20대 대상 숏폼 콘텐츠 시리즈를 기획했습니다.",m:"2026.05 · 팀 4명 중 기획 리드"}];
-document.getElementById('proj-list').innerHTML=proj.map(p=>`<div class="p"><h3>${p.t}</h3><span class="res">${p.r}</span><p>${p.d}</p><small>${p.m}</small></div>`).join('');
-const tl=[["2026.02","○○대학교 경영학과 졸업"],["2025 – 2026","카페 아르바이트 (매장 SNS 관리 겸임)"],["2025","학생회 홍보부장"],["2024","GA4 기초 온라인 과정 수료"]];
-document.getElementById('tl').innerHTML=tl.map(r=>`<div class="row"><b>${r[0]}</b><span>${r[1]}</span></div>`).join('');
-}
-</script>
+<footer class="end" id="contact"><div class="w">
+<h2>함께 일할 기회를<br>기다리고 있습니다</h2>
+<a class="mail" href="mailto:haneul@example.com">haneul@example.com</a>
+<div class="fine"><span>이 페이지는 AEROS 스튜디오의 제작 샘플입니다. 인물, 가게, 수치는 모두 가상입니다.</span><span>© 2026</span></div>
+</div></footer>
 </body>
 </html>
