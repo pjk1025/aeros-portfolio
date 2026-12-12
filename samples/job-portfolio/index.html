@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김하늘 포트폴리오 샘플</title>
+<meta name="description" content="취업 준비생을 위한 1페이지 웹 포트폴리오 샘플입니다. 가상 인물입니다.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--soft:light-dark(#5a626d,#a7afba);--line:light-dark(#e6e9ee,#262b33);--card:light-dark(#f5f7fa,#171b21);--accent:#0a5cff;--hl:#ffb400}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans KR",system-ui,sans-serif;word-break:keep-all}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:58px;gap:12px;flex-wrap:wrap}
+nav b{font-size:18px}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:inline-block;padding:10px;text-decoration:none;border-radius:8px}
+nav ul a:hover,nav ul a:focus-visible{background:var(--card);outline:none}
+header{padding:56px 0 40px;display:grid}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center}
+.kicker{color:var(--accent);font-weight:700;margin:0 0 8px}
+h1{font-size:clamp(34px,6vw,50px);line-height:1.1;margin:0 0 16px}
+h1 mark{background:linear-gradient(transparent 60%,var(--hl) 60%);color:inherit}
+header p{color:var(--soft);font-size:18px;margin:0 0 24px;max-width:32em}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--accent)}
+.btn.main{background:var(--accent);color:#fff}.btn.sub{color:var(--accent)}
+.avatar{aspect-ratio:1;border-radius:24px;background:var(--accent);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;max-width:320px;width:100%;justify-self:end}
+.avatar svg{width:80%}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 20px}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+.proj{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.p{background:var(--card);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.p h3{margin:0;font-size:19px}
+.p .res{font-weight:700;color:var(--accent)}
+.p p{margin:0;color:var(--soft);font-size:15px}
+.p small{color:var(--soft)}
+.tl{display:grid;gap:0}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row b{display:block}
+.row span{color:var(--soft)}
+.contact{display:flex;flex-wrap:wrap;gap:24px;font-size:18px}
+footer{padding:28px 0;color:var(--soft);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:700px){header .wrap{grid-template-columns:minmax(0,1fr)}.avatar{order:-1;max-width:160px;justify-self:start}.row{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>김하늘</b><ul><li><a href="#projects">프로젝트</a></li><li><a href="#career">경력</a></li><li><a href="#contact">연락처</a></li></ul></div></nav>
+
+<header><div class="wrap">
+<div>
+<p class="kicker">신입 마케터 지원</p>
+<h1>숫자로 <mark>증명하는</mark><br>콘텐츠 마케터 김하늘입니다</h1>
+<p>학생회 SNS를 6개월 만에 팔로워 3배로 키웠고, 카페 아르바이트 중 만든 이벤트로 주말 매출을 끌어올렸습니다.</p>
+<div class="btns"><a class="btn main" href="#projects">프로젝트 보기</a><a class="btn sub" href="#contact">연락하기</a></div>
+</div>
+<div class="avatar" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="78" r="40" fill="#ffd9b8"/><path d="M58 70c0-30 20-44 42-44s42 14 42 44c-10-14-26-20-42-20s-32 6-42 20z" fill="#2a1d17"/><path d="M30 200c6-48 34-74 70-74s64 26 70 74z" fill="#fff"/><path d="M84 126h32l-16 22z" fill="#ffb400"/></svg></div>
+</div></header>
+
+<section id="skills"><div class="wrap">
+<h2>할 수 있는 것</h2>
+<div class="skills" id="skills-list"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>프로젝트</h2>
+<div class="proj" id="proj-list"></div>
+</div></section>
+
+<section id="career"><div class="wrap">
+<h2>경력 · 학력</h2>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>연락처</h2>
+<div class="contact"><span>이메일: haneul@example.com</span><span>전화: 010-0000-0000</span></div>
+</div></section>
+
+<footer><div class="wrap">포트폴리오용 샘플입니다. 인물과 경력은 가상입니다. · 제작 AEROS 스튜디오</div></footer>
+
+<script>
+{
+const skills=["인스타그램 운영","카드뉴스 기획","캔바·피그마","구글 애널리틱스 기초","엑셀 데이터 정리","블로그 글쓰기"];
+document.getElementById('skills-list').innerHTML=skills.map(s=>`<span>${s}</span>`).join('');
+const proj=[
+{t:"학생회 인스타그램 리뉴얼",r:"팔로워 420 → 1,350명",d:"게시물 톤을 통일하고 주 3회 카드뉴스를 연재했습니다.",m:"2025.03 – 2025.08 · 기획·디자인 담당"},
+{t:"카페 주말 스탬프 이벤트",r:"주말 방문 고객 증가",d:"아르바이트 중 사장님께 제안해 스탬프 카드와 SNS 인증 이벤트를 진행했습니다.",m:"2025.10 – 2025.12 · 제안·운영"},
+{t:"공모전: 지역 축제 홍보안",r:"장려상",d:"20대 대상 숏폼 콘텐츠 시리즈를 기획했습니다.",m:"2026.05 · 팀 4명 중 기획 리드"}];
+document.getElementById('proj-list').innerHTML=proj.map(p=>`<div class="p"><h3>${p.t}</h3><span class="res">${p.r}</span><p>${p.d}</p><small>${p.m}</small></div>`).join('');
+const tl=[["2026.02","○○대학교 경영학과 졸업"],["2025 – 2026","카페 아르바이트 (매장 SNS 관리 겸임)"],["2025","학생회 홍보부장"],["2024","GA4 기초 온라인 과정 수료"]];
+document.getElementById('tl').innerHTML=tl.map(r=>`<div class="row"><b>${r[0]}</b><span>${r[1]}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
